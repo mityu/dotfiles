@@ -31,11 +31,11 @@ TERM_PROGRAM = "alacritty"
 size = 14.0
 
 [font.bold]
-family = "Cica"
+family = "UDEV Gothic NF"
 style = "Bold"
 
 [font.bold_italic]
-family = "Cica"
+family = "UDEV Gothic NF"
 style = "Bold Italic"
 
 [font.glyph_offset]
@@ -43,11 +43,11 @@ x = 0
 y = 0
 
 [font.italic]
-family = "Cica"
+family = "UDEV Gothic NF"
 style = "Italic"
 
 [font.normal]
-family = "Cica"
+family = "UDEV Gothic NF"
 style = "Regular"
 
 [font.offset]
@@ -460,12 +460,11 @@ semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
 decorations = "full"
 dynamic_padding = false
 dynamic_title = true
-opacity = 0.99
 # startup_mode = "Maximized"
 
 [window.dimensions]
 columns = 110
-lines = 35
+lines = 31
 
 [window.padding]
 x = 0
