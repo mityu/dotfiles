@@ -4,8 +4,8 @@ registries:
     ref: v4.373.0 # renovate: depName=aquaproj/aqua-registry
 
 packages:
-  - name: BurntSushi/ripgrep@15.2.0
-  - name: denoland/deno@v2.9.7
+  - name: BurntSushi/ripgrep@16.0.0
+  - name: denoland/deno@v2.9.8
   - name: fish-shell/fish-shell@4.9.3
-  - name: skim-rs/skim@v5.7.4
-  - name: zellij-org/zellij@v0.45.1
+  - name: skim-rs/skim@v5.9.0
+  - name: zellij-org/zellij@v0.46.1
