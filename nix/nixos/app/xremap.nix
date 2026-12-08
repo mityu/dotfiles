@@ -133,6 +133,7 @@ in
             "Alacritty"
             "Gvim"
             "org.remmina.Remmina.org.remmina.Remmina"
+            "temzdf-gui.temzdf-gui"
           ];
           remap = {
             "C-b" = "Left";
@@ -170,6 +171,7 @@ in
             "org.remmina.Remmina.org.remmina.Remmina"
             "parole.Parole"
             "ristretto.Ristretto"
+            "org.xfce.mousepad.Org.xfce.mousepad"
           ];
           remap = {
             "Super-q" = "C-q";
@@ -212,7 +214,7 @@ in
               launch = [
                 "${lib.getExe pkgs.xdotool}"
                 "getactivewindow"
-                "windowclose"
+                "windowquit"
               ];
             };
           };
