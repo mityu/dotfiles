@@ -24,6 +24,7 @@ let
     rust-analyzer
     texlab
     tinymist
+    typescript
   ];
   update-nix-bash =
     let
