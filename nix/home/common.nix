@@ -13,7 +13,7 @@ let
     actionlint
     bash-language-server
     cmake-language-server
-    rocqPackages.coq-lsp
+    # rocqPackages.rocq-lsp
     efm-langserver
     fish-lsp
     gopls
